@@ -21,7 +21,7 @@ A responsive, custom-built personal developer portfolio showcasing my engineerin
 ├── css/style.css
 ├── js/main.js
 ├── assets/
-│   ├── sanchita-headshot.jpg
+│   ├── sanchita-hero.jpg
 │   ├── sanchita-portrait.jpg
 │   ├── agentic-ai-certificate.pdf
 │   └── Sanchita_Taralkar_Resume.docx
