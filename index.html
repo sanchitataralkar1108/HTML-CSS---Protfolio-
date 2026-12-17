@@ -126,9 +126,9 @@
     <section id="about" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="mono-eyebrow">// 01. about_me</span>
-          <h2 class="section-title">About Me &amp; Developer Profile</h2>
-          <p class="section-subtitle">Passionate about building clean software systems across Java backends, React interfaces, and Python automation.</p>
+          <span class="section-kicker">About Me</span>
+          <h2 class="section-title">Developer Profile</h2>
+          <p class="section-subtitle">Passionate about building clean software systems across Java backends, React interfaces, and Python tools.</p>
         </div>
 
         <div class="bento-about-split">
@@ -152,22 +152,31 @@
             </div>
           </div>
 
-          <!-- Card 2: Code Profile Bento Card -->
-          <div class="bento-card code-card">
-            <div class="code-topbar">
-              <div class="window-dots">
-                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <!-- Card 2: Quick Profile Details -->
+          <div class="bento-card profile-details-card">
+            <h3 class="details-heading">Quick Overview</h3>
+            <div class="details-list">
+              <div class="detail-row">
+                <span class="detail-lbl">Degree</span>
+                <span class="detail-val">B.E. Information Technology</span>
               </div>
-              <span class="code-filename">developer.config.json</span>
+              <div class="detail-row">
+                <span class="detail-lbl">College</span>
+                <span class="detail-val">DBIT, Mumbai (Autonomous)</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-lbl">Internship</span>
+                <span class="detail-val">crEAST Internship Program</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-lbl">Primary Stack</span>
+                <span class="detail-val">Java, Spring Boot, React, Python</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-lbl">Availability</span>
+                <span class="detail-val">Seeking SWE Internships</span>
+              </div>
             </div>
-            <pre class="code-block"><code>{
-  <span class="ck">"name"</span>: <span class="cs">"Sanchita Taralkar"</span>,
-  <span class="ck">"role"</span>: <span class="cs">"IT Undergraduate &amp; Full-Stack Dev"</span>,
-  <span class="ck">"campus"</span>: <span class="cs">"DBIT Mumbai (Autonomous)"</span>,
-  <span class="ck">"internship"</span>: <span class="cs">"crEAST Internship Program"</span>,
-  <span class="ck">"focus"</span>: [<span class="cs">"Spring Boot"</span>, <span class="cs">"React"</span>, <span class="cs">"Python"</span>],
-  <span class="ck">"openToInternships"</span>: <span class="cb">true</span>
-}</code></pre>
           </div>
         </div>
       </div>
@@ -177,15 +186,15 @@
     <section id="education" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="mono-eyebrow">// 02. education</span>
-          <h2 class="section-title">Education &amp; Academic Record</h2>
+          <span class="section-kicker">Education</span>
+          <h2 class="section-title">Academic Record</h2>
           <p class="section-subtitle">Consistent academic performance from secondary schooling through undergraduate engineering.</p>
         </div>
 
         <div class="education-bento-grid">
           <div class="bento-card edu-feature-card">
             <div class="card-badge-row">
-              <span class="mono-chip indigo-chip">UNDERGRADUATE DEGREE</span>
+              <span class="mono-chip indigo-chip">Undergraduate</span>
               <span class="edu-badge">Expected 2029</span>
             </div>
             <h3>Bachelor of Engineering in Information Technology</h3>
@@ -194,14 +203,14 @@
           </div>
 
           <div class="bento-card edu-mini-card">
-            <span class="mono-chip cyan-chip">CLASS XII</span>
+            <span class="mono-chip cyan-chip">Class XII</span>
             <h3>Higher Secondary Certificate (HSC)</h3>
             <div class="edu-big-score">80.17%</div>
             <p class="edu-sub-note">Higher Secondary Board Examination</p>
           </div>
 
           <div class="bento-card edu-mini-card">
-            <span class="mono-chip emerald-chip">CLASS X</span>
+            <span class="mono-chip emerald-chip">Class X</span>
             <h3>Secondary School Certificate (SSC)</h3>
             <div class="edu-big-score">88.40%</div>
             <p class="edu-sub-note">Secondary School Board Examination</p>
@@ -214,9 +223,9 @@
     <section id="skills" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="mono-eyebrow">// 03. technical_skills</span>
-          <h2 class="section-title">Technical Skills &amp; Core Stack</h2>
-          <p class="section-subtitle">Tools, languages, and frameworks used across my academic and live deployed projects.</p>
+          <span class="section-kicker">Technical Skills</span>
+          <h2 class="section-title">Languages, Frameworks &amp; Tools</h2>
+          <p class="section-subtitle">Technologies used across my academic and live deployed projects.</p>
         </div>
 
         <div class="skills-bento-grid">
@@ -286,8 +295,8 @@
       <div class="container">
         <div class="section-head-split">
           <div>
-            <span class="mono-eyebrow">// 04. selected_projects</span>
-            <h2 class="section-title">Featured Engineering Work</h2>
+            <span class="section-kicker">Projects</span>
+            <h2 class="section-title">Featured Work</h2>
             <p class="section-subtitle">Live deployed web applications and team software projects with source repositories.</p>
           </div>
 
@@ -303,7 +312,7 @@
           <!-- PROJECT 1: GOVQUEUE -->
           <article class="bento-card project-card featured-project" data-category="fullstack">
             <div class="project-top-meta">
-              <span class="project-index">01</span>
+              <span class="project-index">Full-Stack Java</span>
               <span class="badge-team">Deployed on Vercel</span>
             </div>
             <h3 class="project-title">GovQueue &ndash; Smart Government Office Queue &amp; Appointment System</h3>
@@ -332,7 +341,7 @@
           <!-- PROJECT 2: GREENPULSE -->
           <article class="bento-card project-card" data-category="react">
             <div class="project-top-meta">
-              <span class="project-index">02</span>
+              <span class="project-index">React Web App</span>
               <span class="badge-team">Deployed on Vercel</span>
             </div>
             <h3 class="project-title">GreenPulse &ndash; Green Habit &amp; Sustainability Tracker</h3>
@@ -361,8 +370,8 @@
           <!-- PROJECT 3: FERTILE HORIZON -->
           <article class="bento-card project-card" data-category="react">
             <div class="project-top-meta">
-              <span class="project-index">03</span>
-              <span class="badge-team">Team Project &bull; Netlify</span>
+              <span class="project-index">Team Project &bull; React</span>
+              <span class="badge-team">Deployed on Netlify</span>
             </div>
             <h3 class="project-title">Fertile Horizon &ndash; Farm Financial Foresight</h3>
             <p class="project-desc">
@@ -386,8 +395,8 @@
           <!-- PROJECT 4: HOSPITAL MANAGEMENT SYSTEM -->
           <article class="bento-card project-card" data-category="python">
             <div class="project-top-meta">
-              <span class="project-index">04</span>
-              <span class="badge-team">Team Project &bull; Python CLI</span>
+              <span class="project-index">Team Project &bull; Python</span>
+              <span class="badge-team">Console Application</span>
             </div>
             <h3 class="project-title">Hospital Management System</h3>
             <p class="project-desc">
@@ -415,8 +424,8 @@
     <section id="experience" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="mono-eyebrow">// 05. experience_and_credentials</span>
-          <h2 class="section-title">Experience, Certifications &amp; Milestones</h2>
+          <span class="section-kicker">Experience &amp; Credentials</span>
+          <h2 class="section-title">Internship, Certifications &amp; Milestones</h2>
           <p class="section-subtitle">Practical internship experience, verified technical workshop certification, and academic achievements.</p>
         </div>
 
@@ -475,7 +484,7 @@
         <!-- Compact Resume Banner -->
         <div class="bento-card resume-cta-banner" id="resume">
           <div class="resume-cta-text">
-            <span class="mono-eyebrow">UPDATED RESUME (CONCISE VERSION)</span>
+            <span class="section-kicker">Resume</span>
             <h3>Need a copy of my updated Resume?</h3>
             <p>Includes GovQueue, GreenPulse, Fertile Horizon, Hospital Management System, crEAST Internship, and Agentic AI Certification.</p>
           </div>
@@ -495,7 +504,7 @@
     <section id="contact" class="section contact-section">
       <div class="container">
         <div class="bento-card contact-card">
-          <span class="mono-eyebrow">// 06. get_in_touch</span>
+          <span class="section-kicker">Contact</span>
           <h2 class="section-title">Let's Connect</h2>
           <p class="contact-lead">
             Looking for a dedicated second-year IT engineering intern for Java, React, or Full-Stack Web opportunities? Reach out directly anytime.
@@ -555,7 +564,7 @@
     <div class="modal-box">
       <div class="modal-header">
         <div>
-          <span class="mono-eyebrow">VERIFIED CREDENTIAL</span>
+          <span class="section-kicker" style="margin-bottom: 0.15rem;">Verified Credential</span>
           <h3>Agentic AI Workshop &ndash; DBIT Mumbai (05&ndash;06 March 2026)</h3>
         </div>
         <div class="modal-header-actions">
