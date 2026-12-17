@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Sanchita Sandeep Taralkar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #09090f;
+      --paper-bg: #ffffff;
+      --navy: #1e3a5f;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-500: #64748b;
+      --border: #cbd5e1;
+      --accent: #2563eb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-page);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-900);
+      padding: 1.5rem 1rem 3rem;
+      line-height: 1.45;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: #12121b;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 0.75rem 1.15rem;
+      border-radius: 12px;
+      color: #f4f4f6;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .t-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .t-btn-back { background: rgba(255, 255, 255, 0.08); color: #e2e8f0; }
+    .t-btn-back:hover { background: rgba(255, 255, 255, 0.15); }
+    .t-btn-primary { background: linear-gradient(135deg, #4f46e5, #0284c7); color: #ffffff; }
+    .t-btn-outline { background: transparent; border: 1px solid rgba(255, 255, 255, 0.25); color: #e2e8f0; }
+
+    .resume-sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper-bg);
+      padding: 2rem 2.35rem;
+      border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .resume-header {
+      text-align: center;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--navy);
+      margin-bottom: 0.95rem;
+    }
+
+    .resume-header h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--slate-900);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-line {
+      font-size: 0.83rem;
+      color: var(--slate-700);
+      margin-bottom: 0.2rem;
+    }
+
+    .links-line {
+      font-size: 0.8rem;
+      color: var(--navy);
+    }
+
+    .links-line a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .links-line a:hover { text-decoration: underline; }
+
+    .sec-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.2rem;
+      margin: 0.95rem 0 0.45rem;
+    }
+
+    p.summary {
+      font-size: 0.86rem;
+      color: var(--slate-700);
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .edu-row strong { font-size: 0.9rem; color: var(--slate-900); }
+    .edu-meta { font-size: 0.82rem; color: var(--slate-700); font-weight: 600; }
+    .edu-sub { font-size: 0.83rem; color: var(--slate-700); margin-top: 0.12rem; }
+
+    .skills-list {
+      list-style: none;
+      font-size: 0.84rem;
+      color: var(--slate-700);
+    }
+
+    .skills-list li { margin-bottom: 0.22rem; }
+    .skills-list strong { color: var(--slate-900); }
+
+    .project-item {
+      margin-bottom: 0.72rem;
+    }
+
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .project-head strong {
+      font-size: 0.9rem;
+      color: var(--slate-900);
+    }
+
+    .project-tech {
+      font-size: 0.79rem;
+      color: var(--navy);
+      font-weight: 600;
+      font-style: italic;
+      margin-bottom: 0.2rem;
+    }
+
+    .bullets {
+      padding-left: 1.15rem;
+      font-size: 0.83rem;
+      color: var(--slate-700);
+    }
+
+    .bullets li { margin-bottom: 0.16rem; }
+
+    .project-links-row {
+      padding-left: 1.15rem;
+      font-size: 0.79rem;
+      color: var(--slate-700);
+      margin-top: 0.15rem;
+    }
+
+    .project-links-row a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .two-col-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      .resume-sheet { padding: 1.35rem 1.15rem; }
+      .two-col-meta { grid-template-columns: 1fr; gap: 0.4rem; }
+    }
+
+    @media print {
+      @page {
+        margin: 0.4in;
+        size: A4;
+      }
+      body {
+        background: #ffffff !important;
+        padding: 0 !important;
+      }
+      .toolbar { display: none !important; }
+      .resume-sheet {
+        box-shadow: none !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+        border-radius: 0 !important;
+      }
+      a { color: var(--navy) !important; text-decoration: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="t-btn t-btn-back">&larr; Back to Portfolio</a>
+    <div class="toolbar-actions">
+      <button type="button" onclick="window.print()" class="t-btn t-btn-primary">Print / Save as PDF</button>
+      <a href="assets/Sanchita_Taralkar_Resume.docx" download="Sanchita_Taralkar_Resume.docx" class="t-btn t-btn-outline">Download .DOCX</a>
+    </div>
+  </div>
+
+  <main class="resume-sheet">
+    <header class="resume-header">
+      <h1>SANCHITA SANDEEP TARALKAR</h1>
+      <div class="contact-line">Mumbai, Maharashtra &bull; +91 8369331687 &bull; sanchitataralkar@gmail.com</div>
+      <div class="links-line">
+        LinkedIn: <a href="https://www.linkedin.com/in/sanchita-taralkar-0523723b3/" target="_blank">linkedin.com/in/sanchita-taralkar-0523723b3</a>
+        &nbsp;|&nbsp;
+        GitHub: <a href="https://github.com/sanchitataralkar1108" target="_blank">github.com/sanchitataralkar1108</a>
+      </div>
+    </header>
+
+    <h2 class="sec-title">Career Objective</h2>
+    <p class="summary">
+      Motivated second-year Information Technology student with hands-on experience in full-stack Java (Spring Boot) and modern web development (React, JavaScript, SQL, Python). Seeking a software engineering internship to build reliable applications and grow in a collaborative engineering team.
+    </p>
+
+    <h2 class="sec-title">Education</h2>
+    <div class="edu-row">
+      <strong>Bachelor of Engineering in Information Technology</strong>
+      <span class="edu-meta">Expected 2029 &bull; CGPA: 8.37 / 10</span>
+    </div>
+    <div class="edu-sub">Don Bosco Institute of Technology, Mumbai (Autonomous) &nbsp;|&nbsp; HSC: 80.17% &nbsp;|&nbsp; SSC: 88.40%</div>
+
+    <h2 class="sec-title">Technical Skills</h2>
+    <ul class="skills-list">
+      <li><strong>Languages:</strong> Java, Python, C, JavaScript (ES6+)</li>
+      <li><strong>Web &amp; Frameworks:</strong> Spring Boot 3, React 19, HTML5, CSS3, RESTful APIs, Vite</li>
+      <li><strong>Databases &amp; ORM:</strong> H2 SQL Database, Spring Data JPA, Hibernate ORM</li>
+      <li><strong>Tools &amp; Concepts:</strong> Git, GitHub, Maven, VS Code, Vercel, OOP, Role-Based Access Control (BCrypt), Data Structures, File &amp; Exception Handling</li>
+    </ul>
+
+    <h2 class="sec-title">Projects</h2>
+
+    <div class="project-item">
+      <div class="project-head">
+        <strong>GovQueue &ndash; Smart Government Office Queue &amp; Appointment System</strong>
+      </div>
+      <div class="project-tech">Java 17, Spring Boot, Spring Data JPA, Hibernate, H2 SQL, HTML5/CSS3/JS, Spring Security (BCrypt), jsQR</div>
+      <ul class="bullets">
+        <li>Built full-stack appointment and live queue portals (Citizen, Desk Officer, Admin) for public offices (Tehsildar, RTO, Municipal Corp).</li>
+        <li>Implemented physical counter QR check-in using ISO-18004 SVG QR codes and live camera scanning (jsQR) to prevent remote check-ins.</li>
+        <li>Engineered FIFO queue sequencing, dynamic wait-time estimates, 3-second polling sync, and BCrypt RBAC with client-cache fallback.</li>
+      </ul>
+      <div class="project-links-row">
+        GitHub: <a href="https://github.com/sanchitataralkar1108/gov-queue-system" target="_blank">github.com/sanchitataralkar1108/gov-queue-system</a>
+        &nbsp;|&nbsp;
+        Live Demo: <a href="https://gov-queue-system.vercel.app" target="_blank">gov-queue-system.vercel.app</a>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-head">
+        <strong>GreenPulse &ndash; Green Habit &amp; Sustainability Tracker</strong>
+      </div>
+      <div class="project-tech">React 19, Vite, JavaScript, CSS3, Lucide React, Browser LocalStorage</div>
+      <ul class="bullets">
+        <li>Developed a responsive sustainability tracker with full CRUD habit templates and dated water (L), electricity (kWh), and plastic logs.</li>
+        <li>Built an Environmental Impact Calculator converting saved resources into avoided kg CO₂e aligned with UN SDGs 12 and 13.</li>
+        <li>Added 7-day/30-day analytics charts, goal streaks, and one-click CSV report export.</li>
+      </ul>
+      <div class="project-links-row">
+        GitHub: <a href="https://github.com/sanchitataralkar1108/greenpulse" target="_blank">github.com/sanchitataralkar1108/greenpulse</a>
+        &nbsp;|&nbsp;
+        Live Demo: <a href="https://greenpulse-alpha.vercel.app" target="_blank">greenpulse-alpha.vercel.app</a>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-head">
+        <strong>Fertile Horizon &ndash; Farm Financial Foresight (Team Project)</strong>
+      </div>
+      <div class="project-tech">React, Monte Carlo Simulation, Git, GitHub</div>
+      <ul class="bullets">
+        <li>Contributed to a responsive financial forecasting web app implementing a Monte Carlo Simulation Engine for multi-scenario projections.</li>
+        <li>Assisted in building financial visualization interfaces and collaborated with teammates via Git and GitHub.</li>
+      </ul>
+      <div class="project-links-row">
+        Live Demo: <a href="https://fertilehorizon.netlify.app/login" target="_blank">fertilehorizon.netlify.app/login</a>
+      </div>
+    </div>
+
+    <div class="project-item">
+      <div class="project-head">
+        <strong>Hospital Management System (Team Project)</strong>
+      </div>
+      <div class="project-tech">Python, NumPy, OOP, File Handling, Exception Handling</div>
+      <ul class="bullets">
+        <li>Built a menu-driven console system with file handling to store, retrieve, search, and update patient records.</li>
+        <li>Collaborated with teammates to integrate OOP encapsulation, NumPy, and input exception handling.</li>
+      </ul>
+      <div class="project-links-row">
+        GitHub: <a href="https://github.com/sanchitataralkar1108/Hospital-Management-System" target="_blank">github.com/sanchitataralkar1108/Hospital-Management-System</a>
+      </div>
+    </div>
+
+    <h2 class="sec-title">Experience</h2>
+    <div class="edu-row">
+      <strong>Intern &ndash; crEAST Internship Program</strong>
+      <span class="edu-meta">DBIT Mumbai</span>
+    </div>
+    <ul class="bullets">
+      <li>Selected for the college internship program, participating in practical engineering tasks and collaborative software projects.</li>
+      <li>Strengthening applied teamwork, technical communication, and real-world problem-solving skills.</li>
+    </ul>
+
+    <div class="two-col-meta">
+      <div>
+        <h2 class="sec-title">Certifications &amp; Achievements</h2>
+        <ul class="bullets">
+          <li><strong>Agentic AI Workshop</strong> &ndash; Colosseum, CSI-DBIT Mumbai (05&ndash;06 Mar 2026)</li>
+          <li>Maintained <strong>8.37/10 CGPA</strong> in First Year Engineering</li>
+          <li>Delivered academic &amp; live full-stack software projects</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="sec-title">Languages</h2>
+        <p class="summary" style="margin-top: 0.25rem;">English &bull; Hindi &bull; Marathi</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
